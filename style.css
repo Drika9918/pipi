@@ -1,0 +1,1183 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #000;
+    color: #fff;
+    overflow-x: hidden;
+    /* ZERA QUALQUER MARGEM OU PADDING PADRÃO */
+    margin: 0; 
+    padding: 0;
+}
+
+/* Header */
+.header {
+    background-color: #000;
+    border-bottom: 2px solid #ff0000;
+    padding: 10px 50px;
+   
+}
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 10px;
+}
+
+.logo-container .logo {
+    height: 55px;
+    width: 200px;
+    left: 10px;
+    position: relative;
+}
+
+/*============ Barra de Pesquisa ============== */
+.search-container {
+  position: fixed;
+  right: 50rem;
+  top: 2rem;
+
+}
+
+#search-form {
+  display: flex;
+  min-width: none;
+  width: auto;
+
+  border-radius: none;
+  background: transparent;
+
+  /* garanti que transicao seja suave */
+
+}
+
+#search-form::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+
+  /* MODIFICAÇÕES AQUI */
+  width: 84%;
+  /* Define a linha com 50% da largura do formulário */
+  left: 6%;
+  /* Move 25% para a direita para centralizar (100% - 50%) / 2 = 25% */
+  /* OU use a técnica moderna: */
+  /* left: 50%; 
+    transform: translateX(-50%) scaleX(0); */
+
+  height: 2px;
+  background-color: var(--red-600);
+
+  /* Ajuste para a nova centralização (se você usou 'left: 25%') */
+  transform: scaleX(0);
+  transform-origin: center;
+  /* Expande do centro para fora */
+
+  opacity: 0;
+  transition: transform 0.4s ease-out, opacity 0.4s ease-out;
+}
+
+/* Efeito de expansão */
+#search-form:hover::after,
+#search-form:focus-within::after {
+  transform: scaleX(1);
+  /* Expande para o 50% definido acima */
+  opacity: 1;
+
+}
+
+#search-input {
+  flex-grow: 1;
+  border: none;
+
+  font-size: 16px;
+  width: 20rem;
+  outline: none;
+  background: transparent;
+  padding-left: 23px !important;
+  width: 0;
+  opacity: 0;
+  left: 10px;
+  color: #ffffff;
+  visibility: hidden;
+  transition: width 0.4s ease-in-out, padding 0.4s, opacity 0.3s, visibility 0.4s;
+}
+
+#search-input::placeholder {
+  color: #ffffff;
+
+
+}
+
+#search-button {
+  color: white;
+  border: none;
+  font-size: 17px;
+  cursor: pointer;
+  flex-shrink: 0;
+  height: 44px;
+  background: transparent;
+
+}
+
+/* Quando o mouse estiver SOBRE o formulário, ele expande */
+#search-form:hover {
+  width: 400px;
+  /* Largura expandida desejada */
+}
+
+/* Quando o mouse estiver SOBRE o formulário, mostre o input */
+#search-form:hover #search-input {
+  width: 100%;
+  padding-left: 28px !important;
+  opacity: 1;
+  visibility: visible;
+}
+
+/* *** IMPORTANTE: Garante que a barra permaneça expandida se o input estiver focado *** */
+/* Isso evita que ela se feche se o usuário estiver digitando */
+#search-form:focus-within {
+  width: 400px;
+  /* Largura expandida desejada */
+}
+
+#search-form:focus-within #search-input {
+  width: 10%;
+  padding: 12px 10px;
+  padding-left: 28px !important;
+  opacity: 1;
+  visibility: visible;
+}
+
+
+
+.account-link {
+     position: relative;
+     right:53px;
+    font-size: 12px;
+     margin-right: 15px;
+}
+
+.account-link a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* ESTILOS ADICIONADOS PARA O CONTADOR */
+.cart-icon-container {
+    position: relative;
+    margin-right: 15px;
+    left: 53px;
+    bottom: 14px;
+   
+}
+
+.cart-icon {
+    font-size: 24px;
+    color: #fff;
+    cursor: pointer;
+}
+
+.cart-badge {
+    position: absolute;
+    top: -8px;
+    right: -10px;
+    background-color: #ff0000;
+    color: white;
+    border-radius: 50%;
+    padding: 3px 6px;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1;
+    min-width: 18px;
+    text-align: center;
+    z-index: 10;
+    border: 1px solid #000;
+}
+
+/* FIM DOS ESTILOS ADICIONADOS */
+
+.navbar {
+    background-color: #222;
+    border-radius: 5px;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 0;
+}
+
+.nav-item a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-item a:hover {
+    color: #ff0000;
+}
+
+/* Main Content */
+.main-content {
+    display: block;
+    justify-content: center;
+    padding: 20px 0;
+}
+
+/* Carousel */
+.carousel-container {
+    width: 100%;
+    /* REMOVA o max-width: 1920px; se quiser que ele vá até a borda em telas gigantes */
+    /* Se você quer que ele preencha absolutamente 100% da tela, deixe apenas width: 100%; */
+    max-width: none; /* Isso garante que não há limite de largura */
+    
+    /* Zera margens/paddings que possam estar empurrando */
+    margin: 0; 
+    padding: 0;
+    
+    position: relative;
+    overflow: hidden;
+    /* Adiciona uma sombra suave embaixo do banner */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5); 
+}
+
+.carousel {
+    display: flex;
+    /* Removemos o transition aqui pois estamos fazendo fade/display block via JS */
+    width: 100%;
+}
+
+.carousel-item {
+    min-width: 100%;
+    height: 500px; /* Mantém a altura fixa que definimos */
+    position: relative;
+    display: none;
+}
+
+.carousel-item.active {
+    display: block;
+    animation: fadeEffect 0.5s; 
+}
+
+.carousel-item img {
+    width: 100%;
+    height: 100%; 
+    
+    /* Object-fit é crucial para preencher o espaço sem distorcer */
+    object-fit: cover; 
+    object-position: center; 
+    display: block;
+}
+
+/* Animação suave */
+@keyframes fadeEffect {
+    from {opacity: 0.4}
+    to {opacity: 1}
+}
+
+.carousel-text-overlay {
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    transform: translateY(-50%);
+    color: #fff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+.carousel-text-overlay h1 {
+    font-size: 4vw;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.carousel-text-overlay .small-text {
+    font-size: 1.2vw;
+    margin-top: 10px;
+    font-weight: 500;
+}
+
+.carousel-dots {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    justify-content: center;
+    z-index: 10;
+}
+
+.dot {
+    height: 12px;
+    width: 12px;
+    margin: 0 8px;
+    background-color: #fff;
+    border-radius: 50%;
+    display: inline-block;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.dot.active {
+    background-color: #ff0000;
+}
+
+/* Seção de Lançamentos Exclusivos */
+.exclusive-launches {
+    background-color: #1a1a1a;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.section-title-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+
+.line {
+    width: 250px;
+    height: 3px;
+    background-color: #ff0000;
+    border: none;
+    position: relative;
+}
+
+.line.left {
+    transform: skewX(-45deg);
+    margin-right: -10px;
+}
+
+.line.right {
+    transform: skewX(45deg);
+    margin-left: -10px;
+}
+
+.section-title {
+    color: #fff;
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin: 0 20px;
+    text-transform: uppercase;
+}
+
+/* Grade de Produtos */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    justify-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.product-card {
+    background-color: #2a2a2a;
+    border: 1px solid #444;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    min-height: 450px;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+}
+
+.product-card img {
+    width: 100%;
+    max-width: 250px;
+    height: 250px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.product-info {
+    padding: 15px 0;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-grow: 1;
+}
+
+.product-name {
+    color: #fff;
+    font-size: 14px;
+    font-weight: 400;
+    margin-bottom: 10px;
+    flex-grow: 1;
+    min-height: 40px;
+}
+
+.product-price {
+    color: #ff0000;
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.view-product-btn {
+    background-color: transparent;
+    color: #fff;
+    border: 2px solid #fff;
+    padding: 10px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    margin-top: auto;
+}
+
+.view-product-btn:hover {
+    background-color: #ff0000;
+    border-color: #ff0000;
+}
+
+/* Footer */
+.footer {
+    background-color: #000;
+    color: #fff;
+    padding-top: 50px;
+    padding-bottom: 20px;
+}
+
+.footer-top-line {
+    border-top: 2px solid #ff0000;
+    margin-bottom: 40px;
+    position: relative;
+    top: -2.6vw;
+}
+
+.footer-content-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    flex-wrap: wrap;
+}
+
+.footer-logo-section {
+    flex: 1;
+    min-width: 250px;
+    margin-bottom: 20px;
+}
+
+.footer-logo {
+    max-width: 150px;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+.social-icons a {
+    color: #fff;
+    font-size: 24px;
+    margin-right: 15px;
+    transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #ff0000;
+}
+
+.footer-column {
+    flex: 1;
+    min-width: 150px;
+    margin-bottom: 20px;
+}
+
+.footer-column h3 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-column ul li {
+    margin-bottom: 10px;
+}
+
+.footer-column ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.footer-column ul li a:hover {
+    color: #ff0000;
+}
+
+.contact-info p {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.contact-info .fas {
+    color: #ff0000;
+    margin-right: 10px;
+}
+
+.payment-icons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 10px;
+}
+
+.payment-icons img {
+    max-width: 50px;
+    height: auto;
+}
+
+/* Estilos do Modal */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(5px);
+}
+
+.modal-content {
+    background-color: #111;
+    margin: 5% auto;
+    padding: 20px;
+    border: 1px solid #444;
+    width: 90%;
+    max-width: 900px;
+    border-radius: 10px;
+    position: relative;
+    animation: fadeIn 0.5s;
+}
+
+.close-btn {
+    color: #fff;
+    font-size: 40px;
+    font-weight: bold;
+    position: absolute;
+    top: 10px;
+    right: 25px;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.close-btn:hover {
+    color: #ff0000;
+}
+
+/* Animação do Modal */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Estilos do Carrinho dentro do Modal - ESTILOS ORIGINAIS (DESKTOP) REVERTIDOS */
+.cart-modal-body {
+    background-color: #111;
+    color: #fff;
+}
+
+.cart-section {
+    padding: 0;
+}
+
+.cart-container {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+
+.cart-items {
+    flex: 2;
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.cart-item {
+    background-color: #2a2a2a;
+    border: 1px solid #444;
+    border-radius: 8px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    height: 120px; /* Mantido como estava (altura de desktop) */
+}
+
+.item-image {
+    max-width: 100px;
+    height: auto;
+    object-fit: contain;
+}
+
+.item-details {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    color: #fff;
+}
+
+/* ESTILOS DE POSICIONAMENTO DO ITEM-DETAILS ORIGINAIS */
+.item-name {
+    font-size: 1rem;
+    font-weight: 600;
+    position: relative;
+    top: vw; /* Voltou ao estilo original (que será corrigido pela media query) */
+}
+
+.item-price {
+    color: #ff0000;
+    font-size: 1.1rem;
+    font-weight: 700;
+    position: relative;
+    top: vw; /* Voltou ao estilo original (que será corrigido pela media query) */
+}
+/* FIM DOS ESTILOS DE POSICIONAMENTO DO ITEM-DETAILS ORIGINAIS */
+
+.item-quantity {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+    position: relative;
+    top: -0.4vw; /* Voltou ao estilo original (que será corrigido pela media query) */
+}
+
+.item-quantity button {
+    background-color: transparent;
+    border: 1px solid #444;
+    color: #fff;
+    width: 30px;
+    height: 30px;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.item-quantity input {
+    background-color: #333;
+    border: none;
+    color: #fff;
+    width: 60px;
+    text-align: center;
+    height: 30px;
+    margin: 0 5px;
+    -moz-appearance: textfield;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.remove-btn {
+    background-color: #ff0000;
+    color: #fff;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: auto;
+}
+
+/* Resumo do Pedido */
+.cart-summary {
+    flex: 1;
+    min-width: 250px;
+    background-color: #2a2a2a;
+    border: 1px solid #444;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.cart-summary h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.summary-item {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+
+.summary-item.total {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #ff0000;
+}
+
+.summary-details hr {
+    border-color: #444;
+    margin: 15px 0;
+}
+
+.checkout-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: #ff0000;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 20px;
+}
+/* FIM DOS ESTILOS DO CARRINHO PADRÃO REVERTIDOS */
+
+
+/* Estilos da Página do Produto (Não modificado) */
+.product-page-main {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #1a1a1a;
+    border-radius: 8px;
+    border: 1px solid #444;
+}
+
+.product-detail-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    align-items: flex-start;
+    margin-bottom: 40px;
+}
+
+.product-image-section {
+    flex: 1;
+    min-width: 300px;
+    background-color: #222;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.product-image-section img {
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.product-info-section {
+    flex: 1;
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.product-price {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #ff0000;
+    margin-bottom: 20px;
+}
+
+.buy-button {
+    background-color: #ff0000;
+    color: #fff;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.buy-button:hover {
+    background-color: #e60000;
+}
+
+.shipping-info {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid #444;
+}
+
+.shipping-info .fas {
+    color: #ff0000;
+    margin-right: 10px;
+}
+
+.zip-code-input {
+    display: flex;
+    margin-top: 10px;
+}
+
+.zip-code-input input {
+    flex-grow: 1;
+    padding: 10px;
+    border: 1px solid #444;
+    background-color: #333;
+    color: #fff;
+    border-radius: 5px 0 0 5px;
+    outline: none;
+}
+
+.zip-code-input button {
+    padding: 10px 15px;
+    background-color: #2a2a2a;
+    color: #ff0000;
+    border: 1px solid #444;
+    border-left: none;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+}
+
+/* Abas de Informação */
+.product-tabs {
+    display: flex;
+    border-bottom: 2px solid #444;
+    margin-bottom: 20px;
+}
+
+.tab-button {
+    background-color: transparent;
+    border: none;
+    color: #fff;
+    padding: 15px 25px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    position: relative;
+    transition: color 0.3s;
+}
+
+.tab-button.active {
+    color: #ff0000;
+}
+
+.tab-button.active::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #ff0000;
+}
+
+.tab-content {
+    padding: 20px 0;
+}
+
+.tab-content.hidden {
+    display: none;
+}
+
+.tab-content ul {
+    list-style-type: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+.tab-content li {
+    background-color: #2a2a2a;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    border-left: 3px solid #ff0000;
+}
+
+/* Adicione esta classe para agrupar os botões */
+.product-actions-buttons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.buy-button,
+.add-to-cart-button {
+    background-color: #ff0000;
+    color: #fff;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.buy-button:hover,
+.add-to-cart-button:hover {
+    background-color: #e60000;
+}
+
+/* Estilo para a mensagem de confirmação no produto */
+.cart-confirmation-message {
+    display: none;
+    background-color: #28a745;
+    color: #fff;
+    padding: 15px 20px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 5px;
+    text-align: center;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+.copy{
+    left: 40vw;
+    top: vw;
+    position: relative;
+}
+
+/* ------------------------------------ */
+/* === Media Queries para Telas Menores === */
+/* ------------------------------------ */
+
+@media (max-width: 992px) {
+    
+    /* Configuração do Header e Menu */
+    .user-actions {
+        justify-content: flex-end;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .logo-container .logo {
+        height: 45px;
+        width: 150px;
+        left: 0;
+    }
+
+    .navbar {
+        display: none;
+    }
+
+    .header {
+        padding: 15px 20px;
+    }
+
+    .cart-icon-container {
+        margin-right: 0;
+    }
+
+    /* ************************************** */
+    /* ESTILOS DO CARRINHO EXCLUSIVOS PARA MOBILE - APENAS RESPONSIVIDADE (CORRIGIDO) */
+    /* ************************************** */
+    
+    .cart-container {
+        flex-direction: column;
+    }
+    
+    .cart-items,
+    .cart-summary {
+        min-width: 100%;
+        max-width: 100%; 
+    }
+    
+    /* Aplica o layout flexível para controle e permite quebra (wrap) */
+    .cart-item {
+        margin: 0 auto; 
+        flex-wrap: wrap; /* Permite a quebra dos elementos */
+        text-align: left;
+        align-items: center; /* Alinha os itens verticalmente */
+        padding-bottom: 20px;
+        height: auto; /* Altura auto para se adaptar ao conteúdo */
+        gap: 15px; /* Espaçamento entre os flex items */
+        /* Redefinindo o layout do item para mobile */
+        display: flex; 
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .item-image {
+        max-width: 80px;
+        height: 80px;
+        object-fit: contain;
+        order: 1; 
+        margin: 0; 
+    }
+
+    .item-details {
+        flex-grow: 1; 
+        min-width: 150px;
+        align-self: center; 
+        order: 2; 
+        /* Remove o flex-direction column padrão do desktop para quebrar corretamente */
+        flex-direction: column; 
+        display: flex;
+    }
+    
+    /* Remove os posicionamentos fixos (vw) que causavam o problema de layout em mobile */
+    .item-name {
+        position: static;
+        top: auto;
+        margin-bottom: 5px; 
+    }
+
+    .item-price {
+        position: static;
+        top: auto;
+    }
+    
+    /* Posição da quantidade e do botão de remoção na linha de baixo (quebra) */
+    .item-quantity {
+        order: 3; 
+        margin-top: 10px; 
+        align-self: center; 
+    }
+    
+    .remove-btn {
+        position: static;
+        order: 4; 
+        margin-left: auto; 
+        margin-top: 10px;
+        align-self: center; 
+        padding: 8px 15px;
+    }
+
+
+}
+
+@media (max-width: 768px) {
+    /* Ajustes gerais para tablets e celulares */
+
+    .hamburger-menu {
+        display: block !important;
+        color: #fff;
+        font-size: 1.5em;
+        position: relative;
+        left: 7.6vw;
+    }
+
+    .main-nav {
+        display: none;
+    }
+
+    .menu-navegacao-completo {
+        display: flex;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+
+    .section-title {
+        font-size: 1.8rem;
+    }
+
+    .line {
+        width: 100px;
+    }
+
+    .footer-content-wrapper {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-top-line{
+        position: relative;
+        top: -10vw;
+    }
+
+    .footer-logo-section,
+    .footer-column {
+        min-width: unset;
+        width: 100%;
+        margin-bottom: 30px;
+    }
+
+    .social-icons {
+        margin-top: 20px;
+    }
+
+    .footer-column h3 {
+        text-align: center;
+    }
+
+    .footer-column ul {
+        text-align: center;
+    }
+
+    .contact-info {
+        text-align: center;
+    }
+
+    .payment-icons {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+
+    /* Ajustes para celulares menores */
+    .section-title {
+        font-size: 1.5rem;
+    }
+
+    .line {
+        width: 50px;
+    }
+
+    .product-card {
+        min-height: 400px;
+    }
+
+    .carousel-text-overlay {
+        left: 5%;
+    }
+
+    .carousel-text-overlay h1 {
+        font-size: 5vw;
+    }
+
+    .carousel-text-overlay .small-text {
+        font-size: 2.5vw;
+    }
+
+    /* Ajuste extra no carrinho para telas muito pequenas */
+    .item-image {
+        max-width: 60px;
+        height: 60px;
+    }
+}

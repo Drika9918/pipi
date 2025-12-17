@@ -1,0 +1,141 @@
+@charset "UTF-8";
+@import url('https://fonts.googleapis.com/css2?family=Play:wght@400;700&display=swap');
+*{
+    padding: 0px;
+    margin: 0px;
+    
+}
+html , body{
+    margin: 0%;
+  font-family: "play";
+}
+.right-login{
+    width: 50vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    left: 500px;
+}
+
+.card-login{
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, 0.459);
+    backdrop-filter: blur(14px);
+    width: 48%;
+    height: 60%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 30px 35px ;
+    border-radius: none;
+    transform: translate(-50px -50px );
+    box-shadow: 0px  19px 70px solid rgb(221, 221, 221);
+    transition: 0.6s ease-out;
+    overflow: visible;
+    outline: none;
+   
+ 
+}
+
+.card-login-img{
+    width: 8vw;
+    position: relative;
+    bottom: 20px;
+}
+.card-login>h1{
+    color: rgb(255, 255, 255);
+    font-size: 800;
+    position: relative;
+    bottom: 10px;
+    align-items: center;
+}
+.field{
+    width: 100%;
+
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    background: transparent;
+    
+}
+
+a{
+    color: rgb(0, 0, 0);
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    border: none;
+
+}
+p>a{
+  
+    color: aliceblue;
+    font-size: 9px;
+    position: relative;
+    left: 178px;
+   
+}
+p>a:hover{
+    color: rgb(180, 6, 6);
+}
+
+
+.field>input{
+    width: 99%;
+    height: 60px;
+    border-top:10px ;
+    border-left: 10px;
+    border-right:10px ;
+    border-color: rgba(255, 255, 255, 0.527);
+    padding: 15px;
+    background: transparent;
+    color: rgb(255, 255, 255);
+    font-size: 1em;
+    box-shadow: 2px 10px 20px solid black;
+    box-sizing: border-box;
+    outline: none;
+   
+  
+   
+}
+.field>label{
+    color: aliceblue;
+}
+
+
+.btn-login{
+    width: 100%;
+    padding: 16px 0px;
+    margin: 25px;
+    border:none;
+    border-radius: 5px;
+    outline: none;
+    text-transform: uppercase;/*deixa em maiuculo*/
+    font-weight: 800;
+    letter-spacing: 2px;/*espaçamento das letras */
+    color: rgb(0, 0, 0);
+    background: rgb(255, 255, 255);
+    cursor: pointer; 
+    box-shadow: 0px 10px 50px 13px rgba(63, 63, 63, 0.884);
+    position: relative;
+    left: 50%;
+    opacity: 0;
+    transition: 0.6s ease-out;
+    transform: translate(-50%,125%);
+    box-sizing: border-box;
+   
+   
+}
+.card-login:hover{
+    border-color: rgba(255, 255, 255, 0.74);
+    box-shadow:0 4px 18px  20px  rgba(158, 154, 154, 0.459) ;
+
+}
+.card-login:hover .btn-login{
+    transform: translate(-50%,-50%);
+    opacity: 1;
+}

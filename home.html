@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberX</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="top-bar">
+            <div class="logo-container">
+                <img src="Captura_de_tela_2025-09-11_165417-removebg-preview (1).png" alt="Logo CyberX" class="logo">
+            </div>
+<div class="search-container">
+    <form action="#" id="search-form" autocomplete="off">
+        <input type="text" id="search-input" placeholder="O que deseja encontrar?">
+        <button type="submit" id="search-button">
+            <i class="fas fa-search"></i> 
+        </button>
+    </form>
+</div>
+
+            <div class="user-actions">
+
+                <div class="account-link">
+                    <span>Minha Conta</span>
+                    <br>
+                 <a href="admin.html">admin</a>
+                </div>
+                <div class="cart-icon-container">
+                    <i class="fas fa-shopping-cart cart-icon" id="open-cart-modal"></i>
+                    <span id="cart-item-count" class="cart-badge">0</span>
+                </div>
+            </div>
+        </div>
+
+        <nav class="navbar">
+            <ul class="nav-list">
+                <li class="nav-item"><a href="perifericos.html">Periférico</a></li>
+                <li class="nav-item"><a href="computadores.html">Computadores</a></li>
+                <li class="nav-item"><a href="cadeiras.html">Cadeiras</a></li>
+                <li class="nav-item"><a href="monitores.html">Monitores</a></li>
+                <li class="nav-item"><a href="celulares.html">Celulares</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <div class="carousel-container">
+            <div class="carousel">
+                <div class="carousel-item active">
+                    <img src="Design sem nome (1).png" alt="Imagem 1 - Placa de Vídeo">
+                </div>
+                <div class="carousel-item">
+                    <img src="Minimalismo por fora. Potência por dentro. (1).png" alt="Imagem 2">
+                </div>
+                <div class="carousel-item">
+                    <img src="Design que Hipnotiza. Uma curva estética que transforma seu setup em uma obra de arte..png" alt="Imagem 3">
+                </div>
+            </div>
+            <div class="carousel-dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </div>
+    </main>
+
+    <section class="exclusive-launches">
+        <div class="section-title-container">
+            <hr class="line left">
+            <h2 class="section-title">Lançamentos Exclusivos</h2>
+            <hr class="line right">
+        </div>
+
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="image-removebg-preview.png" alt="Placa Mãe A520-A-V1.0 ADM AM4">
+                <div class="product-info">
+                    <p class="product-name">Placa Mãe A520-A-V1.0 ADM AM4 - Angthumb</p>
+                    <p class="product-price">R$ 339,90</p>
+                    <button class="view-product-btn" data-id="1">Ver Produto</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="image__1_-removebg-preview.png" alt="Placa Mãe H610M-A Intel">
+                <div class="product-info">
+                    <p class="product-name">Placa Mãe H610M-A Intel Core i9, i7, i5, i3, Pentium e Celeron de 13...</p>
+                    <p class="product-price">R$ 398,99</p>
+                    <button class="view-product-btn" data-id="2">Ver Produto</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="71Py7pmSbuL._AC_SX679_-removebg-preview (1).png" alt="Placa Mãe B450 AO2">
+                <div class="product-info">
+                    <p class="product-name">Placa Mãe B450 AO2 - AM4 L - Angthumb</p>
+                    <p class="product-price">R$ 419,90</p>
+                    <button class="view-product-btn" data-id="3">Ver Produto</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="D_NQ_NP_746941-MLU77156916376_072024-O__1_-removebg-preview.png" alt="Asus Rog Phone 6">
+                <div class="product-info">
+                    <p class="product-name">Asus Rog Phone 6 256 GB Phantom black 8 GB RAM</p>
+                    <p class="product-price">R$ 4.588,00</p>
+                    <button class="view-product-btn" data-id="4">Ver Produto</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="0033a48af0e3f87a570ddbd42e456214-removebg-preview (1).png"
+                    alt="Smartphone Samsung Galaxy S24 Ultra">
+                <div class="product-info">
+                    <p class="product-name">Smartphone Samsung Galaxy S24 Ultra 6,8" Galaxy AI 256GB Titânio Preto 5G
+                        12GB RAM Câm. Quádrupla 200MP + Selfie 12MP Bateria 5000mAh Dual Chip</p>
+                    <p class="product-price">R$ 4.990,00</p>
+                    <button class="view-product-btn" data-id="5">Ver Produto</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="OPHS-removebg-preview.png" alt="Realme GT6">
+                <div class="product-info">
+                    <p class="product-name">Realme GT6 Dual SIM 256 GB Verde 12 GB RAM</p>
+                    <p class="product-price">R$ 4.419,00</p> 
+                    <button class="view-product-btn" data-id="6">Ver Produto</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="exclusive-launches">
+        <div class="section-title-container">
+            <hr class="line left">
+            <h2 class="section-title">Conforto e Desempenho</h2>
+            <hr class="line right">
+        </div>
+
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="image__2_-removebg-preview.png" alt="Teclado Evolut EG206 Hawke Gamer">
+                <div class="product-info">
+                    <p class="product-name">Teclado Evolut EG206 Hawke Gamer Com Fio</p>
+                    <p class="product-price">R$ 64,90</p>
+                    <button class="view-product-btn" data-id="7">Ver Produto</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="OIP-removebg-preview.png" alt="Headset Fone Vinik Go Play">
+                <div class="product-info">
+                    <p class="product-name">Headset Fone Vinik Go Play FM85 com Microfone P2 Preto</p>
+                    <p class="product-price">R$ 50,90</p>
+                    <button class="view-product-btn" data-id="8">Ver Produto</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="th111-removebg-preview.png" alt="Mouse Gamer GFire Led">
+                <div class="product-info">
+                    <p class="product-name">Mouse Gamer GFire Led Rainbow MGG016</p>
+                    <p class="product-price">R$ 30,00</p>
+                    <button class="view-product-btn" data-id="9">Ver Produto</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="81A-kSebBRL._AC_SX679_-removebg-preview.png" alt="PC Gamer Thermaltake">
+                <div class="product-info">
+                    <p class="product-name">PC Gamer Thermaltake LCGS Versa i570S...</p>
+                    <p class="product-price">R$ 20.092,00</p>
+                    <button class="view-product-btn" data-id="10">Ver Produto</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="71se5EPcaIL._AC_SY879_-removebg-preview.png" alt="Cadeira Gamer EC3 Cyan">
+                <div class="product-info">
+                    <p class="product-name">Cadeira Gamer EC3 Cyan THUNDERX3</p>
+                    <p class="product-price">R$ 1.223,00</p>
+                    <button class="view-product-btn" data-id="11">Ver Produto</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="61KdJ51oAfL._AC_SX679_-removebg-preview.png" alt="PC Gamer Extreme">
+                <div class="product-info">
+                    <p class="product-name">PC Gamer Extreme Core i9 11900F, RTX 4060 8GB...</p>
+                    <p class="product-price">R$ 7.999,00</p>
+                    <button class="view-product-btn" data-id="12">Ver Produto</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+
+        <div class="footer-content-wrapper">
+            <div class="footer-logo-section">
+                <img src="Captura_de_tela_2025-09-11_165417-removebg-preview (1).png" alt="Logo CyberX"
+                    class="footer-logo">
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h3>INSTITUCIONAL</h3>
+                <ul>
+                    <li><a href="#">Sobre Nós</a></li>
+                    <li><a href="#">Como Comprar</a></li>
+                    <li><a href="#">Segurança</a></li>
+                    <li><a href="#">Envio</a></li>
+                    <li><a href="#">Pagamento</a></li>
+                    <li><a href="#">Tempo de Garantia</a></li>
+                    <li><a href="#">Trocas e Devoluções</a></li>
+                    <li><a href="#">Fale Conosco</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>ATENDIMENTO</h3>
+                <div class="contact-info">
+                    <p><i class="fas fa-phone"></i> (61) XXXXX-XXXX</p>
+                    <p><i class="fas fa-envelope"></i> cyberx123@gmail.com</p>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h3>FORMAS DE PAGAMENTO</h3>
+                <div class="payment-icons">
+                    <img src="visa-logo-800x450.webp" alt="Visa">
+                    <img src="OIP (2).webp" alt="Mastercard">
+                    <img src="OIP (3).webp" alt="Amex">
+                    <img src="elo_logo_vetor.png" alt="Elo">
+                    <img src="logo-pix-png-930x616.png" alt="Pix">
+                    <img src="boleto-Logo-1-5848.jpg" alt="Boleto">
+                    <img src="R.jpg" alt="Banco">
+                    <img src="OIP (4).webp" alt="JCB">
+                </div>
+            </div>
+        </div>
+        <p class="copy">&copy; 2025 CyberX. Todos os direitos reservados.</p>
+    </footer>
+
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div class="cart-modal-body">
+                <section class="cart-section">
+                    <div class="section-title-container">
+                        <hr class="line left">
+                        <h2 class="section-title">Meu Carrinho</h2>
+                        <hr class="line right">
+                    </div>
+                    
+                    <div class="cart-container">
+                        <div class="cart-items">
+                            </div>
+                        <div class="cart-summary">
+                            <h3>Resumo do Pedido</h3>
+                            <div class="summary-details">
+                                <div class="summary-item">
+                                    <span>Subtotal</span>
+                                    <span id="subtotal">R$ 0,00</span>
+                                </div>
+                                <div class="summary-item">
+                                    <span>Frete</span>
+                                    <span id="frete">R$ 0,00</span>
+                                </div>
+                                <hr>
+                                <div class="summary-item total">
+                                    <span>Total</span>
+                                    <span id="total">R$ 0,00</span>
+                                </div>
+                            </div>
+                            <button class="checkout-btn">Finalizar Compra</button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

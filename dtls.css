@@ -1,0 +1,24 @@
+@import url(login03.css);
+@import url(fundo03.css);
+@import url(style03.css);
+
+
+*{
+    padding: 0; 
+    margin: 0;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+:root{
+    --text:#EDF1F7;
+    --red:#FF0000;
+    --blur:#0000FF;
+    --gren:#008000;
+    --yellow:#FFFF00;
+
+}
+::-webkit-scrollbar{ /*tira a rolagem lateral*/
+        width: 0px;
+        height: 0px;
+    }
+   

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computadores - CyberX</title>
+    <link rel="stylesheet" href="stylee.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="top-bar">
+            <div class="logo-container">
+                <a href="home.html">
+                    <img src="Captura_de_tela_2025-09-11_165417-removebg-preview (1).png" alt="Logo CyberX"
+                        class="logo">
+                </a>
+            </div>
+            <div class="search-container">
+                <form action="#" id="search-form" autocomplete="off">
+                    <input type="text" id="search-input" placeholder="O que deseja encontrar?">
+                    <button type="submit" id="search-button">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </form>
+            </div>
+            <div class="user-actions">
+                <div class="account-link">
+                  
+                </div>
+                <i class="fas fa-shopping-cart cart-icon" id="open-cart-modal"></i>
+            </div>
+        </div>
+        <nav class="navbar">
+            <ul class="nav-list">
+                <li class="nav-item"><a href="perifericos.html">Periférico</a></li>
+                <li class="nav-item"><a href="computadores.html">Computadores</a></li>
+                <li class="nav-item"><a href="cadeiras.html">Cadeiras</a></li>
+                <li class="nav-item"><a href="monitores.html">Monitores</a></li>
+                <li class="nav-item"><a href="celulares.html">Celulares</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="product-listing-main">
+        <div class="sidebar">
+            <div class="filter-section">
+                <h3>Marcas</h3>
+                <label><input type="checkbox" data-filter="brand" value="Angthumb"> Angthumb</label>
+                <label><input type="checkbox" data-filter="brand" value="CyberX"> CyberX</label>
+                <label><input type="checkbox" data-filter="brand" value="Shop"> Shop</label>
+                <label><input type="checkbox" data-filter="brand" value="ByteVale"> ByteVale</label>
+            </div>
+            <div class="filter-section">
+                <h3>Categorias</h3>
+                <label><input type="checkbox" data-filter="category" value="PC Gamer"> PC Gamer</label>
+                <label><input type="checkbox" data-filter="category" value="PC Office"> PC Office</label>
+            </div>
+            <div class="filter-section">
+                <h3>Preços</h3>
+                <label><input type="checkbox" data-filter="price" value="0-1000"> Até R$ 1.000,00</label>
+                <label><input type="checkbox" data-filter="price" value="1000-2000"> De R$ 1.000,01 a R$
+                    2.000,00</label>
+                <label><input type="checkbox" data-filter="price" value="2000-3000"> De R$ 2.000,01 a R$
+                    3.000,00</label>
+                <label><input type="checkbox" data-filter="price" value="3000-999999"> Acima de R$ 3.000,00</label>
+            </div>
+            <button class="filter-button">FILTRAR</button>
+        </div>
+        <div class="product-list-container" id="product-list">
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-top-line"></div>
+        <div class="footer-content-wrapper">
+            <div class="footer-logo-section">
+                <a href="home.html">
+                    <img src="Captura_de_tela_2025-09-11_165417-removebg-preview (1).png" alt="Logo CyberX"
+                        class="footer-logo">
+                </a>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h3>INSTITUCIONAL</h3>
+                <ul>
+                    <li><a href="#">Sobre Nós</a></li>
+                    <li><a href="#">Como Comprar</a></li>
+                    <li><a href="#">Segurança</a></li>
+                    <li><a href="#">Envio</a></li>
+                    <li><a href="#">Pagamento</a></li>
+                    <li><a href="#">Tempo de Garantia</a></li>
+                    <li><a href="#">Trocas e Devoluções</a></li>
+                    <li><a href="#">Fale Conosco</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>ATENDIMENTO</h3>
+                <div class="contact-info">
+                    <p><i class="fas fa-phone"></i> (61) XXXXX-XXXX</p>
+                    <p><i class="fas fa-envelope"></i> cyberx123@gmail.com</p>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h3>FORMAS DE PAGAMENTO</h3>
+                <div class="payment-icons">
+                    <img src="visa-logo-800x450.webp" alt="Visa">
+                    <img src="OIP (2).webp" alt="Mastercard">
+                    <img src="OIP (3).webp" alt="Amex">
+                    <img src="elo_logo_vetor.png" alt="Elo">
+                    <img src="logo-pix-png-930x616.png" alt="Pix">
+                    <img src="boleto-Logo-1-5848.jpg" alt="Boleto">
+                    <img src="R.jpg" alt="Banco">
+                    <img src="OIP (4).webp" alt="JCB">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+     <script src="script.js"></script>
+    <script src="scriptt.js"></script>
+    <script src="computadores.js"></script>
+</body>
+
+</html>
